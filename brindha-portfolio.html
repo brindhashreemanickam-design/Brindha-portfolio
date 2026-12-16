@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brindha Shree Manickam | Salesforce Business Analyst and Admin</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#032d60;--blue:#0176d3;--bg:#f3f8fd;--card:#fff;--text:#1c2b3f;--line:#cfe0f3;--done:#04844b;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--ink:#d8ebff;--blue:#4fb0ff;--bg:#07172e;--card:#0d2342;--text:#d5e2f2;--line:#1f3d66;--done:#3bd28a}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:17px/1.6 "Source Sans 3",system-ui,sans-serif}
+.wrap{max-width:1040px;margin:auto;padding:0 22px}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;color:var(--ink);line-height:1.2}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);letter-spacing:-.02em}
+h2{font-size:1.7rem;margin-bottom:20px}
+h3{font-size:1.1rem}
+a{color:var(--blue)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+nav{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end;padding:18px 0}
+nav a{text-decoration:none;font-weight:600}
+header{padding:40px 0 30px}
+header p{font-size:1.25rem;max-width:62ch;margin:16px 0 24px}
+.btn{display:inline-block;padding:11px 22px;border-radius:8px;border:2px solid var(--blue);text-decoration:none;font-weight:600;margin:0 8px 8px 0}
+.btn.main{background:#0176d3;border-color:#0176d3;color:#fff}
+section{padding:42px 0;scroll-margin-top:10px}
+.path{display:flex;gap:4px;overflow-x:auto;padding-bottom:6px}
+.path button{flex:1 0 auto;border:0;cursor:pointer;background:var(--line);color:var(--ink);font:600 .95rem "Source Sans 3",sans-serif;padding:13px 24px;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%,14px 50%)}
+.path button.past{background:#04844b;color:#fff}
+.path button[aria-pressed=true]{background:#032d60;color:#fff}
+.path button:focus-visible{outline-offset:-5px}
+.panel{background:var(--card);border-left:5px solid var(--blue);border-radius:10px;padding:20px 24px;margin-top:12px;min-height:120px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.stats div{background:var(--card);padding:20px}
+.stats b{display:block;font:700 2rem Sora,sans-serif;color:var(--done)}
+.note{font-size:.95rem;margin-top:10px}
+.job{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin-bottom:14px}
+summary{cursor:pointer}
+summary h3{display:inline}
+.job small{display:block;font-size:1rem}
+.job ul{margin-top:12px;padding-left:20px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:26px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px;padding:0;list-style:none}
+.chips li{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:3px 12px;font-size:.95rem}
+footer{background:#032d60;color:#fff;padding:48px 0;margin-top:30px}
+footer h2,footer a{color:#fff}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav,.path,.btn{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Sections"><a href="#process">How I work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav>
+<header>
+<h1>Brindha Shree Manickam</h1>
+<h3>Salesforce Business Analyst and Admin, Atlanta, GA</h3>
+<p>I turn business needs into Salesforce solutions people actually use, from the first stakeholder interview through release and adoption.</p>
+<a class="btn main" href="mailto:brindhashreemanickam24@gmail.com">Email me</a><a class="btn" href="#experience">See my experience</a>
+</header>
+
+<section id="process">
+<h2>How I take a request from idea to adoption</h2>
+<div class="path" id="path"></div>
+<div class="panel" aria-live="polite"><h3 id="st"></h3><p id="sd"></p></div>
+</section>
+
+<section aria-labelledby="res">
+<h2 id="res">Results as a Salesforce Administrator</h2>
+<div class="stats">
+<div><b>40%</b>less manual effort through Flows and automation, at best</div>
+<div><b>25%</b>better forecast accuracy, at best</div>
+<div><b>~30%</b>fewer data inconsistencies</div>
+<div><b>~20%</b>faster case resolution</div>
+<div><b>90%+</b>active user adoption</div>
+</div>
+<p class="note">Calibre Infotech, April 2022 to December 2023.</p>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<details class="job" open><summary><h3>Salesforce Business Analyst, Technaux</h3><small>May 2025 to present, Atlanta, GA</small></summary>
+<ul>
+<li>Own the feature request lifecycle in Jira and Rally: intake, prioritization, development tracking and release.</li>
+<li>Run workshops across Sales, Service, Marketing, Finance and Operations, and write BRDs, FRDs, user stories and As-Is / To-Be flows.</li>
+<li>Coordinate releases spanning Salesforce, ERP, CPQ and APIs, and define MuleSoft data flows with developers.</li>
+<li>Lead UAT, support training and track adoption with reports and dashboards.</li>
+</ul></details>
+<details class="job"><summary><h3>Salesforce Business Analyst (Admin) Intern, Wecovr Health Insurance</h3><small>January to May 2025, remote (UK)</small></summary>
+<ul>
+<li>Defined lead scoring, case management and customer lifecycle requirements for Sales and Service Cloud.</li>
+<li>Built Salesforce, Power BI and Tableau dashboards for pipeline, SLA and resolution time.</li>
+<li>Helped implement Queues, SLAs and Knowledge, cleaned CRM data and ran UAT.</li>
+</ul></details>
+<details class="job"><summary><h3>Salesforce Administrator, Calibre Infotech</h3><small>April 2022 to December 2023, India</small></summary>
+<ul>
+<li>Administered Sales Cloud, Service Cloud and Account Engagement (Pardot) with 99%+ data accuracy.</li>
+<li>Managed profiles, permission sets, role hierarchy, sharing rules and field-level security.</li>
+<li>Improved marketing-to-sales lead conversion by about 15% and delivery timelines by about 20%.</li>
+<li>Supported Apex, SOQL, testing and deployments.</li>
+</ul></details>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills" id="sk"></div>
+</section>
+
+<section id="credentials">
+<h2>Credentials and education</h2>
+<ul class="chips">
+<li>Salesforce Certified Platform Developer</li><li>Tableau Desktop Specialist</li><li>IBM Enterprise Design Thinking Practitioner</li><li>Stukent Digital Marketing Analytics Simternship</li>
+</ul>
+<p style="margin-top:20px"><strong>MBA, Business Analytics</strong>, Illinois Institute of Technology, Chicago (GPA 3.6)<br><strong>B.Com, Business Applications</strong>, Sri Krishna College of Arts and Science, Coimbatore (GPA 3.5)</p>
+</section>
+</div>
+
+<footer id="contact"><div class="wrap">
+<h2>Let’s talk about your Salesforce roadmap</h2>
+<p><a href="mailto:brindhashreemanickam24@gmail.com">brindhashreemanickam24@gmail.com</a><br><a href="tel:+13124782711">(312) 478-2711</a></p>
+</div></footer>
+
+<script>
+const stages=[
+["Intake","I capture each request and the business problem behind it, using Jira or Rally."],
+["Discovery","Interviews and workshops with stakeholders, plus As-Is and To-Be process maps."],
+["Prioritize","Impact and feasibility analysis keeps the backlog tied to business goals."],
+["Define","User stories with INVEST-quality acceptance criteria, BRDs, FRDs and solution designs."],
+["Build","I work with developers, admins and integration teams on configuration, data flows and APIs."],
+["UAT","Test scenarios, defect tracking and business sign-off before anything ships."],
+["Adopt","Training, release notes and adoption dashboards that feed the next improvement."]];
+const path=document.getElementById('path');
+function show(n){
+[...path.children].forEach((b,i)=>{b.setAttribute('aria-pressed',i===n);b.className=i<n?'past':''});
+document.getElementById('st').textContent=stages[n][0];
+document.getElementById('sd').textContent=stages[n][1];
+}
+stages.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.textContent=s[0];b.onclick=()=>show(i);path.append(b)});
+show(0);
+const skills={
+"Salesforce":"Sales Cloud,Service Cloud,Marketing Cloud,CPQ,Lightning and Classic,Flows,Apex,SOQL,LWC,Data Loader,Sandbox and deployment",
+"Business analysis":"User stories,BRD and FRD,Process mapping,UAT,Backlog management,Agile and Scrum,Six Sigma (DMAIC),Change management",
+"Data and reporting":"Power BI,DAX,Tableau,SQL,Python,Excel,KPI dashboards,Forecasting",
+"Integrations and tools":"MuleSoft,DocuSign,Conga,AppExchange,Jira,Rally,Lucidchart,Mural",
+"Marketing analytics":"A/B testing,Lead scoring,Journey optimization,Campaign analysis,CAC and LTV",
+"Development":"HTML,CSS,JavaScript,Java"};
+for(const [k,v] of Object.entries(skills))document.getElementById('sk').insertAdjacentHTML('beforeend',`<div><h3>${k}</h3><ul class="chips">${v.split(',').map(x=>`<li>${x}</li>`).join('')}</ul></div>`);
+</script>
+</body>
+</html>
